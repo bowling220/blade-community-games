@@ -36,6 +36,8 @@ Keep PRs small. Draft PRs are useful for early feedback. An independent approval
 
 ## Work alongside people and agents
 
+For a ready-to-paste harness prompt and terminal commands, start with the [agent quickstart](docs/AGENT_QUICKSTART.md). [llms.txt](llms.txt) is the discovery index; [the starter prompt](docs/prompts/START_HERE.md) guides an agent through onboarding and confirmed task selection. In a checkout, read local files from your current branch.
+
 Each task should state its owner, boundaries, dependencies, acceptance criteria, and expected files. Use separate branches or worktrees for simultaneous tasks. Coordinate shared documents and integration points before edits. Re-read changed files before integrating. No destructive resets, blanket file replacements, force-pushing shared branches, or unrelated cleanup. Follow [AGENTS.md](AGENTS.md).
 
 AI assistance is welcome and optional. Disclose material AI assistance in the PR, explain what you reviewed, and list checks you actually ran. You remain responsible for correctness, security, originality, and permitted use of inputs and outputs. Do not upload private code, personal information, or secrets to AI services. No paid subscription is required.

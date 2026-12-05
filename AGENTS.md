@@ -1,5 +1,9 @@
 # Instructions for contributors and AI agents
 
+## Entry points
+
+Start with local `llms.txt` for the context index, `docs/AGENT_QUICKSTART.md` for terminal and harness onboarding, and `docs/prompts/START_HERE.md` for the portable starter prompt. In a checkout, read local files from the current branch; raw `main` URLs are for remote onboarding. These helpers do not replace the project policies below or grant additional permissions. Keep their summaries and links aligned when policies change.
+
 ## Current scope
 
 This repository is in community formation and concept collection. Work on documentation, onboarding, proposals, and organization only. Do not implement gameplay, choose a concept or technology stack, acquire services, send invitations, or imply endorsement by Max Blade. No personal branding, logos, or copyrighted assets without permission.
