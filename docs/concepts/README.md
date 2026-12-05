@@ -1,5 +1,7 @@
 # Game concept sketches
 
+**Two ways to explore these ideas:** the original notebook sketches below, and [five gameplay-screen mockups](GAMEPLAY_MOCKUPS.md) showing possible camera views, game art and UI. Both sets are preserved; the gameplay gallery includes each original for comparison.
+
 Five early visual discussion starters for Blade Community Games. **None is a selected game, approved feature list, chosen art style, or playable screenshot.** Names, camera views, controls, UI numbers, and scenes are placeholders. These are AI-generated planning illustrations commissioned by the organizer, not hand-drawn contributor artwork or production game assets.
 
 We used a consistent rough pencil-and-color notebook treatment to make the ideas easy to compare. The community can propose entirely different looks, genres, mechanics, or concepts. Single-player/multiplayer, stack, and target device support remain open. The existing [rights and licensing hold](../RIGHTS_AND_LICENSING.md) still applies; publishing this gallery does not select a license or settle ownership.

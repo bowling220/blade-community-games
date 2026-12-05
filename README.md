@@ -63,7 +63,7 @@ Discussions are for ideas, questions, and proposals. Issues are for agreed, acti
 
 The [roadmap](ROADMAP.md) starts with people and concepts, then agreements, then a community-approved first milestone. A proposal is not an instruction to start building.
 
-Need something to react to? Browse [five rough game-screen concept sketches](docs/concepts/README.md). These AI-generated planning images are discussion starters, not a selected game or final art direction. Remix the ideas or propose something completely different.
+Need something to react to? Browse [five gameplay-screen mockups](docs/concepts/GAMEPLAY_MOCKUPS.md) for possible camera views, environments and UI, or the [original notebook concept sketches](docs/concepts/README.md) for the broader ideas. Both sets are AI-generated planning images, not screenshots of running games or a selected art direction. Remix the ideas or propose something completely different.
 
 ## Credits and rights
 
