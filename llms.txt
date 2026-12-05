@@ -24,6 +24,7 @@ Start by reading the starter prompt, quickstart, and AGENTS.md below. In a check
 
 ## Task resources
 
+- [Visual concept gallery](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/concepts/README.md): Five organizer-requested AI-generated gameplay sketches for discussion, not selected game direction or production assets; links to prompts and image descriptions.
 - [Contribution categories](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/CONTRIBUTION_CATEGORIES.md): Multiple specialties and all experience levels welcome.
 - [Proposal template](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/templates/PROPOSAL.md): Develop a community proposal without treating it as approved.
 - [Contributor credits](https://raw.githubusercontent.com/bowling220/blade-community-games/main/CONTRIBUTORS.md): Recognition for code and non-code contributions.
