@@ -19,7 +19,7 @@ Board: https://github.com/users/bowling220/projects/1
 
 ## Owner actions before broad launch
 
-1. Provide exact GitHub usernames if collaborator invitations are desired. No invitations have been sent. Ordinary participation only needs the public link; see [invitation guidance](MAINTAINERS.md#inviting-community-members).
+1. A community invitation has been shared in the Discord channel. Provide exact GitHub usernames if repository collaborator invitations are also desired. Ordinary participation only needs the public link; see [invitation guidance](MAINTAINERS.md#inviting-community-members).
 2. Optionally supply the exact Discord handle or private contact link to publish for moderation. No email is planned. For now GitHub Report content handles abuse reports and public issues handle only non-sensitive questions. No private contact details have been invented or published.
 3. Announce the community launch and explicit concept collection window (at least 14 days), then follow the documented discussion and voting process. No vote or final deadline has been selected during setup. Create native poll options in GitHub when a specific vote is ready; repository form files cannot preconfigure the choices for a future native poll.
 4. Reach explicit agreement on rights, ownership, licensing, monetization, and any revenue arrangement before substantial development. No LICENSE file or commercial terms have been selected.

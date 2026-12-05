@@ -86,4 +86,4 @@ Our current focus is one game. A lasting collaborative team, more games, softwar
 | [Community decisions](docs/COMMUNITY_DECISIONS.md) | Proposals and voting |
 | [Maintainer guide](docs/MAINTAINERS.md) | Triage, board, permissions, and invitations |
 
-**Organizer:** [@bowling220](https://github.com/bowling220). No community invitations have been sent as part of setup.
+**Organizer:** [@bowling220](https://github.com/bowling220). A community invitation has been shared in the Discord channel. Everyone is welcome to introduce themselves and contribute ideas.
