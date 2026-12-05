@@ -8,6 +8,8 @@ Start with local `llms.txt` for the context index, `docs/AGENT_QUICKSTART.md` fo
 
 This repository is in community formation and concept collection. Work on documentation, onboarding, proposals, and organization only. Do not implement gameplay, choose a concept or technology stack, acquire services, send invitations, or imply endorsement by Max Blade. No personal branding, logos, or copyrighted assets without permission.
 
+The organizer has separately authorized the static community website in `website/`. Follow its `AGENTS.md` and `README.md` for the website build, checks and Render configuration. Website frontend tooling does not select the community game's technology stack; gameplay remains out of scope.
+
 Read README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, SECURITY.md, docs/COMMUNITY_DECISIONS.md, and docs/RIGHTS_AND_LICENSING.md before work. Respect the development gates in ROADMAP.md. Public visibility is not a software or asset license. Do not independently decide ownership, revenue sharing, licensing, or monetization.
 
 ## Coordinated work

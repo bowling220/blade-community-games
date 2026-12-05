@@ -24,6 +24,7 @@ Start by reading the starter prompt, quickstart, and AGENTS.md below. In a check
 
 ## Task resources
 
+- [Community website](https://raw.githubusercontent.com/bowling220/blade-community-games/main/website/README.md): Static Render deployment settings, local checks, public GitHub data behavior and asset provenance; separate from game development.
 - [Visual concept gallery](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/concepts/README.md): Five organizer-requested AI-generated gameplay sketches for discussion, not selected game direction or production assets; links to prompts and image descriptions.
 - [Gameplay-screen mockups](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/concepts/GAMEPLAY_MOCKUPS.md): Five additional AI-generated game-screen references with camera/layout notes, exact prompts and preserved original sketch comparisons; no implemented game or approved art direction.
 - [Contribution categories](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/CONTRIBUTION_CATEGORIES.md): Multiple specialties and all experience levels welcome.

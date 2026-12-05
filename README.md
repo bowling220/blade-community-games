@@ -79,6 +79,8 @@ Read the [multi-specialist collective proposal](docs/MULTI_SPECIALIST_COLLECTIVE
 
 ## Project guide
 
+The community website is isolated in [`website/`](website/README.md). Its [Render deployment instructions](website/README.md#deploy-immediately-on-render) provide the exact free Static Site configuration. The site presents current planning and the possible collective vision; it does not implement the game or select its stack.
+
 | Document | Purpose |
 | --- | --- |
 | [Contributing](CONTRIBUTING.md) | Onboarding, task claims, forks, review, bugs, AI assistance |
