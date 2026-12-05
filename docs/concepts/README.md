@@ -59,4 +59,3 @@ Help a small place change through visible consequences: a rebuilt bridge, flowin
 ## Add your own direction
 
 Which idea makes you want to contribute, and what would you change? Combine parts, sketch another camera view, suggest a smaller first milestone, or propose something completely new. Text-only ideas are just as welcome as images. Use the [proposal template](../templates/PROPOSAL.md), and keep suggestions separate from implementation until the community decisions and agreements are complete.
-
