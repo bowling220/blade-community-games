@@ -38,6 +38,8 @@ for (const page of pages) {
   }
 }
 await cp(join(root, 'assets'), join(output, 'assets'), { recursive: true });
+await cp(join(root, 'LICENSES'), join(output, 'LICENSES'), { recursive: true });
+await copyFile(join(root, 'LICENSING.md'), join(output, 'LICENSING.md'));
 await copyFile(join(root, '..', 'llms.txt'), join(output, 'llms.txt'));
 for (const file of ['index.html', 'assets/favicon.svg', 'assets/concepts/the-last-moving-town.jpg']) await access(join(output, file));
 await writeFile(join(output, 'robots.txt'), 'User-agent: *\nAllow: /\n');

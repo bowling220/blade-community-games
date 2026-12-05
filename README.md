@@ -69,7 +69,7 @@ Need something to react to? Browse [five gameplay-screen mockups](docs/concepts/
 
 Ideas, art, music, testing, documentation, community work, and code all deserve recognition. [CONTRIBUTORS.md](CONTRIBUTORS.md) explains how to receive or correct credit.
 
-**No project software or asset license has been selected.** Public repository visibility does not itself grant permission to reuse or commercially distribute contributions. Do not assume an open-source license. Revenue sharing, commercial ownership, intellectual property ownership, licensing, and monetization remain unresolved and must be discussed and agreed before substantial development. See [the full hold](docs/RIGHTS_AND_LICENSING.md).
+**The community website has scoped licenses: MIT for code and CC BY 4.0 for original content.** See [website licensing](website/LICENSING.md) for coverage and exclusions. **Game and other repository licensing remains undecided.** Public repository visibility does not itself grant permission to reuse or commercially distribute contributions. Do not assume an open-source license. Revenue sharing, commercial ownership, intellectual property ownership, licensing, and monetization remain unresolved and must be discussed and agreed before substantial development. See [the full hold](docs/RIGHTS_AND_LICENSING.md).
 
 ## Beyond the first game: a possible community collective
 
