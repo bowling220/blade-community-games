@@ -30,7 +30,22 @@ For dashboard-created sites, optionally copy these response headers from `render
 - `Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self' https://api.github.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'`
 - `Permissions-Policy: camera=(), microphone=(), geolocation=()`
 
-No SPA rewrite is needed: the site uses real in-page section links. `404.html` provides a useful missing-page view. Post-deploy smoke check: load the homepage on desktop and phone, open/close the menu, select a different concept, filter specialties, follow a Discussion link, and confirm the GitHub feed either loads or shows an honest unavailable state. Test an unknown path for the 404 page.
+No SPA rewrite is needed: the build emits a real `index.html` document for each page directory. `404.html` provides a useful missing-page view. Post-deploy smoke check: load the homepage on desktop and phone, navigate directly to `/games/` and refresh it, open/close the menu, select a different concept, filter specialties, follow a Discussion link, and confirm the GitHub feed either loads or shows an honest unavailable state. Test an unknown path for the 404 page.
+
+## Separate pages
+
+| URL | Content |
+| --- | --- |
+| `/`, `/index.html`, `/home/` | Homepage and community introduction |
+| `/projects/` | Current game project and possible future projects |
+| `/games/` | Community Game #001, concept previews and the open brief |
+| `/specialties/` | All contribution areas and specialty filters |
+| `/community/` | Ideas, proposals, introductions and contributor onboarding |
+| `/activity/` | Real public GitHub statistics, issues and commits |
+| `/roadmap/` | Community project stages |
+| `/about/` | Collective vision, unofficial status and rights information |
+
+The shared header and footer use ordinary page links with an active-page indicator. Pages work on direct entry or refresh without JavaScript routing. The only same-page fragment link is the accessibility skip link to the main content. GitHub data is requested only on the Activity page; filters and the concept picker initialize only where their markup exists.
 
 References checked during setup: [Render Static Sites](https://render.com/docs/static-sites), [first deployment settings](https://render.com/docs/your-first-deploy), and [Blueprint specification](https://render.com/docs/blueprint-spec). Static Sites are free within Render’s applicable workspace quotas; no service was purchased or created during repository preparation.
 
@@ -56,7 +71,7 @@ node serve.mjs 4188 no-js
 
 Use a new port/origin for offline mode so an existing public-data cache does not mask the empty-cache failure state. Offline mode blocks GitHub fetches; no-js mode blocks scripts while leaving the real content and navigation usable. CSP errors in those modes are expected. Normal preview uses the same CSP as the Blueprint.
 
-`check.mjs` checks built HTML section links, local assets, duplicate IDs, module imports, concept assets and output size. The Node test suite exercises real failure classes: zero counts, issue-only totals, partial failures, cache freshness and expiry, denied/corrupt storage, contributor pagination, incomplete API results, timeouts and unsafe links. Browser QA is still necessary for layout, contrast, focus and interactions.
+`check.mjs` checks every built page and alias for page links, fragment-free navigation, local assets, duplicate IDs, a single main heading, resolved template slots, module imports, concept assets and output size. The Node test suite exercises real failure classes: zero counts, issue-only totals, partial failures, cache freshness and expiry, denied/corrupt storage, contributor pagination, incomplete API results, timeouts and unsafe links. Browser QA is still necessary for layout, contrast, focus and interactions.
 
 ## Public GitHub integration
 
@@ -79,7 +94,10 @@ GitHub’s unauthenticated API is IP-rate-limited and search has separate limits
 
 ```text
 website/
-  index.html, style.css   Accessible static content and responsive layout
+  index.html             Shared HTML layout template (rendered at build time)
+  content/*.html         Page content fragments
+  pages.mjs              Route manifest, page titles and navigation entries
+  style.css              Shared responsive styling
   app.js                 Menu, filters, concept picker and data presentation
   github.mjs             Replaceable read-only data provider
   config.mjs             Public concept metadata
@@ -87,7 +105,8 @@ website/
   build.mjs              Dependency-free static packaging
   check.mjs, tests/       Validation
   serve.mjs              Local preview only
-  dist/                  Generated, ignored deploy output
+  dist/index.html        Generated homepage; /home/index.html is an alias
+  dist/*/index.html      Generated page documents; all dist/ output is ignored
 ```
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for the future Cloudflare D1 and Discord OAuth boundary. They are not currently connected, and no sign-in buttons, pretend forms, user profiles or member counts are displayed. No game implementation is included.

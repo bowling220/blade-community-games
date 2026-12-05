@@ -14,3 +14,17 @@ Verified locally on December 5, 2026. Render deployment itself has not been crea
 - Original repository PNGs, game proposals, issue templates, Discussions, contribution workflow, rights documents and branch protection were preserved. Only the community website and its documentation/build configuration were added or updated.
 
 Repeatable commands and offline/no-JS preview modes are in [README.md](README.md). Future D1/OAuth work is design guidance only, not a connected or tested backend.
+
+## Local multi-page revision
+
+The site is split into eight standalone pages: Home, Projects, Games, Specialties, Community, Activity, Roadmap and About. The homepage also resolves at `/index.html` and `/home/`. Each page has its own title/description and one main heading; a shared build-time layout provides consistent navigation and active-page indicators. Navigation uses real paths, with only the accessibility skip link using a fragment.
+
+Validation for the local revision:
+
+- Build passed for eight pages plus the home alias. The built-site check passed for nine page documents plus 404, 219 links/assets, all page/section targets, duplicate IDs, template slots, imports and concept images.
+- All ten existing GitHub-provider tests passed. Shared JavaScript now initializes optional filters, concept previews and refresh controls only on their relevant pages; no shared-script errors were observed across all eight pages after the fix.
+- Browser navigation reached every page with the correct title and active state. Direct entry and reload on Games, the `/games` to `/games/` local redirect, `/home/` and `/index.html` were checked. The concept picker and specialty filters work after moving to separate pages.
+- All eight routes showed no horizontal overflow at 320 CSS pixels. Mobile navigation and page transitions were checked at 390 pixels, and desktop Games/Community layouts were visually inspected.
+- Activity still renders real GitHub counts, issues and commits. Other pages do not make GitHub API requests. Shared stylesheet/assets use root-relative paths so nested-page reloads work.
+
+Render build and publish settings are unchanged. This revision was prepared and verified locally, then committed at the organizer’s request. Remote publication and deployment are separate steps.

@@ -1337,3 +1337,32 @@ select {
     position: relative;
   }
 }
+
+/* Shared page layout: each destination is a complete static document. */
+.nav-row nav a[aria-current="page"], .site-footer nav a[aria-current="page"] {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+.page-main { min-height: 65vh; }
+.page-main h1 { font-size: clamp(2.25rem, 4.8vw, 3.7rem); }
+.page-main .section-heading h1 { margin-top: 14px; }
+.page-main .section:first-child .vision-layout { border-top: 0; padding-top: 0; }
+.page-main .ideas-layout h1 { margin-block: 16px 24px; }
+.page-directory { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.page-directory > a { padding: 30px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); text-decoration: none; background: var(--surface); }
+.page-directory > a:hover { background: var(--soft); }
+.page-directory h3 { margin-block: 20px 14px; font-size: 1.4rem; line-height: 1.25; }
+.page-directory p { font-size: .95rem; }
+.game-feature { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
+.game-brief > p:not(.large-copy) { margin-bottom: 20px; }
+.game-feature .board-heading { flex-wrap: wrap; }
+.community-links h2 { margin-top: 16px; }
+.site-footer nav { flex-wrap: wrap; }
+@media (max-width: 960px) {
+  .game-feature { grid-template-columns: 1fr; gap: 36px; }
+  .page-directory { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .page-directory > a { padding: 24px; }
+}

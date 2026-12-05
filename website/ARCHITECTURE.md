@@ -4,6 +4,8 @@
 
 Render serves `dist/` as static files. `app.js` owns UI behavior; `github.mjs` is an isolated public read-only provider returning per-source `{ data, source, fetchedAt, error? }` records. This keeps transport/cache/failure behavior outside presentation. `config.mjs` stores public concept metadata only. There is no authenticated session, backend, database schema, private data collection or write API.
 
+The build combines the shared `index.html` layout template, `pages.mjs` route manifest and `content/*.html` fragments into standalone HTML documents under page directories. Navigation uses real URLs, not hash sections or client-side routing. Header/footer content and active-page state are generated consistently at build time. JavaScript enhancements are optional and initialize only on relevant pages; public GitHub requests run only when the Activity markup is present.
+
 The `createGitHubProvider().load()` contract is the seam for future server-supplied public project information. Replacing this provider must preserve clear source/timestamps and unavailable states, and must not label repository statistics as membership. Maintain the phase text through reviewed content changes rather than inferring consensus from activity.
 
 ## Future Cloudflare D1

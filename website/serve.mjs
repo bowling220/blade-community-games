@@ -1,6 +1,6 @@
 // Local preview only. Not a Render start command or production server.
 import { createServer } from 'node:http';
-import { readFile } from 'node:fs/promises';
+import { readFile, access } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve, sep, extname } from 'node:path';
 const root = fileURLToPath(new URL('./dist/', import.meta.url));
@@ -12,6 +12,17 @@ const types = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 
 createServer(async (request, response) => {
   try {
     const path = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
+    if (path !== '/' && !path.endsWith('/') && !extname(path)) {
+      const index = resolve(root, `.${path}/index.html`);
+      if (index.startsWith(resolve(root) + sep)) {
+        try {
+          await access(index);
+          response.writeHead(308, { Location: `${path}/${new URL(request.url, 'http://localhost').search}` });
+          response.end();
+          return;
+        } catch { /* Unknown paths continue to the real 404 page. */ }
+      }
+    }
     const target = resolve(root, `.${path.endsWith('/') ? `${path}index.html` : path}`);
     if (!target.startsWith(resolve(root) + sep)) throw new Error('Invalid path');
     const content = await readFile(target);
