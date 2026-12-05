@@ -63,6 +63,8 @@ Discussions are for ideas, questions, and proposals. Issues are for agreed, acti
 
 The [roadmap](ROADMAP.md) starts with people and concepts, then agreements, then a community-approved first milestone. A proposal is not an instruction to start building.
 
+Need something to react to? Browse [five rough game-screen concept sketches](docs/concepts/README.md). These AI-generated planning images are discussion starters, not a selected game or final art direction. Remix the ideas or propose something completely different.
+
 ## Credits and rights
 
 Ideas, art, music, testing, documentation, community work, and code all deserve recognition. [CONTRIBUTORS.md](CONTRIBUTORS.md) explains how to receive or correct credit.
