@@ -11,7 +11,7 @@ There are no release dates or promised game features. Community capacity determi
 | 4 — Collaborative development | Claim approved tasks, develop on branches, review PRs, test, and credit contributors | Agreed milestone works and is verified; known issues recorded; no unreviewed merge |
 | 5 — Reflect and iterate | Collect feedback, review credits, improve workflow, decide next milestone | Community review recorded and next scope approved |
 
-Concept collection does not start an automatic countdown from repository creation. The organizer will announce the participation period after inviting the community; no usernames have been supplied and no invitations have been sent. Do not begin gameplay during stages 0–2.
+The organizer has shared a community invitation in the Discord channel. Concept collection does not start an automatic countdown from repository creation or this status update; the organizer will announce the explicit participation window. Do not begin gameplay during stages 0–2.
 
 ## Possible future opportunities
 
