@@ -1,0 +1,90 @@
+{
+  "title": "[Proposal] ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "All game decisions remain open. This proposal is for discussion, not implementation. Read docs/COMMUNITY_DECISIONS.md and docs/RIGHTS_AND_LICENSING.md."
+      }
+    },
+    {
+      "type": "dropdown",
+      "id": "area",
+      "attributes": {
+        "label": "Decision area",
+        "options": [
+          "Game concept",
+          "Game name",
+          "Game genre",
+          "Theme",
+          "Art style",
+          "Core gameplay loop",
+          "Single-player or multiplayer",
+          "Technology stack (evaluation only)",
+          "Target platforms",
+          "Features",
+          "Development priorities",
+          "Governance and rights"
+        ]
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "summary",
+      "attributes": {
+        "label": "Summary and benefit",
+        "description": "Describe the player experience or community benefit."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "alternatives",
+      "attributes": {
+        "label": "Alternatives and tradeoffs",
+        "description": "Include defer/rework, feasibility, dependencies, and effort."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "accessibility",
+      "attributes": {
+        "label": "Accessibility and participation",
+        "description": "How can different players and contributors participate?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "rights",
+      "attributes": {
+        "label": "Rights, risks, and unknowns",
+        "description": "Sources, permissions, costs, risks; no unlicensed assets."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "questions",
+      "attributes": {
+        "label": "Questions and proposed participation window",
+        "description": "What input do you need? A vote must be announced separately."
+      },
+      "validations": {
+        "required": true
+      }
+    }
+  ]
+}

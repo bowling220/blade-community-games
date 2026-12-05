@@ -1,0 +1,44 @@
+{
+  "title": "[Vote] ",
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Use only after an announced discussion window. Add native poll options in the GitHub interface; this form does not create a poll by itself."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "proposal",
+      "attributes": {
+        "label": "Proposal and discussion link",
+        "description": "Summarize options fairly, including defer/rework."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "rules",
+      "attributes": {
+        "label": "Voting rules and deadline",
+        "description": "Eligibility, one-person-one-vote, method, timezone, participation expectations, and at least seven days open."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "limits",
+      "attributes": {
+        "label": "Decision limits and follow-up",
+        "description": "Ties and unresolved concerns return to discussion. A poll cannot transfer rights. Link the result and decision record after close."
+      },
+      "validations": {
+        "required": true
+      }
+    }
+  ]
+}

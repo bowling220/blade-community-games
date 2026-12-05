@@ -1,0 +1,82 @@
+{
+  "name": "Bug report",
+  "description": "Report a reproducible problem; never disclose security details here.",
+  "labels": [
+    "bug",
+    "status: ideas"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Welcome! Read CONTRIBUTING.md and the rights/licensing hold. This is an unofficial community initiative. Use private vulnerability reporting for security issues."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "summary",
+      "attributes": {
+        "label": "What went wrong?",
+        "description": "Describe the problem and affected area."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "reproduce",
+      "attributes": {
+        "label": "Steps to reproduce",
+        "description": "Numbered steps with a minimal example; redact all private data."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "expected",
+      "attributes": {
+        "label": "Expected behavior",
+        "description": "What should happen?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "actual",
+      "attributes": {
+        "label": "Actual behavior",
+        "description": "What actually happens?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "environment",
+      "attributes": {
+        "label": "Environment",
+        "description": "Browser/device/OS and version or documentation location."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "evidence",
+      "attributes": {
+        "label": "Evidence and context",
+        "description": "Redacted screenshots, logs, related issues, and frequency."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

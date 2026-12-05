@@ -1,0 +1,15 @@
+{
+  "blank_issues_enabled": false,
+  "contact_links": [
+    {
+      "name": "Ideas, questions, and introductions",
+      "url": "https://github.com/bowling220/blade-community-games/discussions",
+      "about": "Join community planning before implementation."
+    },
+    {
+      "name": "Private vulnerability report",
+      "url": "https://github.com/bowling220/blade-community-games/security/advisories/new",
+      "about": "Keep vulnerabilities, credentials, and private information out of public issues."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Contribution task",
+  "description": "Propose bounded work with acceptance criteria.",
+  "labels": [
+    "type: task",
+    "status: ideas"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Welcome! Read CONTRIBUTING.md and the rights/licensing hold. This is an unofficial community initiative. Use private vulnerability reporting for security issues."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "goal",
+      "attributes": {
+        "label": "Goal and contribution category",
+        "description": "What will improve and who benefits?"
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "scope",
+      "attributes": {
+        "label": "Scope, files, and exclusions",
+        "description": "Boundaries and likely files; preserve unrelated work."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "criteria",
+      "attributes": {
+        "label": "Acceptance criteria",
+        "description": "Observable completion conditions."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "dependencies",
+      "attributes": {
+        "label": "Dependencies and rights",
+        "description": "Links, decisions needed, permissions, and blockers."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "claim",
+      "attributes": {
+        "label": "Interest in helping",
+        "description": "Optional interests and availability; wait for a confirmed claim."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

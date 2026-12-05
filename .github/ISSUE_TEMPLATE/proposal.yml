@@ -1,0 +1,61 @@
+{
+  "name": "Proposal tracking",
+  "description": "Track a Discussion and its decision; do not start implementation.",
+  "labels": [
+    "type: proposal",
+    "category: ideas",
+    "status: ideas"
+  ],
+  "body": [
+    {
+      "type": "markdown",
+      "attributes": {
+        "value": "Welcome! Read CONTRIBUTING.md and the rights/licensing hold. This is an unofficial community initiative. Use private vulnerability reporting for security issues."
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "discussion",
+      "attributes": {
+        "label": "Discussion link",
+        "description": "Start in Ideas using the proposal form, then link it here."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "summary",
+      "attributes": {
+        "label": "Question and alternatives",
+        "description": "Include defer/rework and unknowns."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "process",
+      "attributes": {
+        "label": "Participation and voting plan",
+        "description": "Windows, timezone, eligibility, options, accessibility, and decision gates."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "outcome",
+      "attributes": {
+        "label": "Outcome and next steps",
+        "description": "Leave pending until decision; include evidence and explicit rights agreements if relevant."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

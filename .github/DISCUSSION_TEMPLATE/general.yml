@@ -1,0 +1,27 @@
+{
+  "title": "[Community] ",
+  "body": [
+    {
+      "type": "textarea",
+      "id": "topic",
+      "attributes": {
+        "label": "Introduction or community topic",
+        "description": "Share your public handle and any interests, questions, or coordination topic."
+      },
+      "validations": {
+        "required": true
+      }
+    },
+    {
+      "type": "textarea",
+      "id": "help",
+      "attributes": {
+        "label": "How would you like to participate?",
+        "description": "Multiple specialties and newcomers are welcome; avoid personal details."
+      },
+      "validations": {
+        "required": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+<div align="center">
+
+# Blade Community Games
+
+### Built together. Played by everyone.
+
+**One ambitious browser game. Many interests. Room for everyone.**
+
+[Join the conversation](https://github.com/bowling220/blade-community-games/discussions) · [Find a task](https://github.com/bowling220/blade-community-games/issues) · [Project board](https://github.com/users/bowling220/projects/1) · [Start contributing](CONTRIBUTING.md)
+
+</div>
+
+---
+
+> **Unofficial and community-led.** This initiative was started by a member of Max Blade’s community. It is not officially owned, operated, or endorsed by Max Blade. His name does not imply affiliation. Do not use his personal branding, logo, or copyrighted assets without permission.
+
+## What we’re building together
+
+We want to bring people with different interests, experience levels, and specialties together to develop one large browser-based game. Traditional and AI-assisted development are welcome. Learning, asking questions, sharing ideas, and helping someone else all count.
+
+**We are currently organizing and collecting concepts.** No game concept, genre, name, art style, gameplay loop, player mode, technology stack, or additional target platform has been selected. No gameplay implementation has begun. The browser is the intended delivery medium; device and browser support will be decided together.
+
+## Find your place
+
+Contribute in areas you actually enjoy. Explore as many specialties as you like; you never have to choose just one.
+
+| Build and explore | Create and imagine | Support the community |
+| --- | --- | --- |
+| Game development | UI/UX design | Testing and quality assurance |
+| Frontend development | 2D artwork | Hosting and infrastructure |
+| Backend development | 3D modeling | Community management |
+| AI-assisted development | Animation | Game ideas and suggestions |
+| Hardware and technical experimentation | Music and sound design | Documentation and onboarding |
+| | Storytelling and worldbuilding | |
+
+See the [contribution categories](docs/CONTRIBUTION_CATEGORIES.md) for examples and labels. During this phase, focus on discussion, research, documentation, and organization. Save substantial code and production assets until decisions and rights are agreed.
+
+## Your first five minutes
+
+1. Read our [Code of Conduct](CODE_OF_CONDUCT.md) and [rights and licensing hold](docs/RIGHTS_AND_LICENSING.md).
+2. Introduce yourself in Discussions: interests, what you enjoy, and anything you want to learn. Experience and availability are optional; no private information is needed.
+3. Submit a concept in **Ideas**, or help develop someone else’s proposal.
+4. Browse **good first issue** and **help wanted** tasks. Comment before starting so a maintainer can confirm the scope and claim.
+5. Follow [CONTRIBUTING.md](CONTRIBUTING.md) to fork, make a focused change, and open a pull request. Direct write access is not required.
+
+## Decisions belong to the community
+
+Discussions are for ideas, questions, and proposals. Issues are for agreed, actionable work. Polls support community decisions after an open discussion period. Read the [decision process](docs/COMMUNITY_DECISIONS.md) for participation windows, voting, ties, and decision records.
+
+The [roadmap](ROADMAP.md) starts with people and concepts, then agreements, then a community-approved first milestone. A proposal is not an instruction to start building.
+
+## Credits and rights
+
+Ideas, art, music, testing, documentation, community work, and code all deserve recognition. [CONTRIBUTORS.md](CONTRIBUTORS.md) explains how to receive or correct credit.
+
+**No project software or asset license has been selected.** Public repository visibility does not itself grant permission to reuse or commercially distribute contributions. Do not assume an open-source license. Revenue sharing, commercial ownership, intellectual property ownership, licensing, and monetization remain unresolved and must be discussed and agreed before substantial development. See [the full hold](docs/RIGHTS_AND_LICENSING.md).
+
+## A foundation that can grow
+
+Our current focus is one game. A lasting collaborative team, more games, software projects, hardware experiments, community events, game jams, collaborative livestreams, or a larger virtual collective are possible future directions, not commitments.
+
+## Project guide
+
+| Document | Purpose |
+| --- | --- |
+| [Contributing](CONTRIBUTING.md) | Onboarding, task claims, forks, review, bugs, AI assistance |
+| [Code of Conduct](CODE_OF_CONDUCT.md) | Participation and moderation |
+| [Agent instructions](AGENTS.md) | Safe work by human developers and AI agents |
+| [Security](SECURITY.md) | Private vulnerability reporting and credential handling |
+| [Roadmap](ROADMAP.md) | Stages and development gates |
+| [Contributor credits](CONTRIBUTORS.md) | Recognition across all specialties |
+| [Community decisions](docs/COMMUNITY_DECISIONS.md) | Proposals and voting |
+| [Maintainer guide](docs/MAINTAINERS.md) | Triage, board, permissions, and invitations |
+
+**Organizer:** [@bowling220](https://github.com/bowling220). No community invitations have been sent as part of setup.
