@@ -27,40 +27,45 @@ const mobile = matchMedia('(max-width: 960px)');
 mobile.addEventListener('change', () => closeMenu());
 
 const filters = document.querySelector('#specialty-filters');
-filters.hidden = false;
-filters.addEventListener('click', event => {
-  const button = event.target.closest('button[data-filter]');
-  if (!button) return;
-  filters.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
-  let visible = 0;
-  document.querySelectorAll('.specialty').forEach(card => {
-    card.hidden = button.dataset.filter !== 'all' && card.dataset.group !== button.dataset.filter;
-    if (!card.hidden) visible++;
+if (filters) {
+  filters.hidden = false;
+  filters.addEventListener('click', event => {
+    const button = event.target.closest('button[data-filter]');
+    if (!button) return;
+    filters.querySelectorAll('button').forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+    let visible = 0;
+    document.querySelectorAll('.specialty').forEach(card => {
+      card.hidden = button.dataset.filter !== 'all' && card.dataset.group !== button.dataset.filter;
+      if (!card.hidden) visible++;
+    });
+    document.querySelector('#filter-result').textContent = `${visible} specialty areas shown. Explore as many as you like.`;
   });
-  document.querySelector('#filter-result').textContent = `${visible} specialty areas shown. Explore as many as you like.`;
-});
+}
 
-document.querySelector('#concept-picker').hidden = false;
-document.querySelector('#concept-select').addEventListener('change', async event => {
-  const slug = event.target.value;
-  const concept = concepts[slug];
-  if (!concept) return;
-  const image = document.querySelector('#concept-image');
-  image.src = `assets/concepts/${slug}.jpg`;
-  image.alt = concept.alt;
-  document.querySelector('#concept-name').textContent = concept.title;
-  document.querySelector('#concept-announcement').textContent = `${concept.title}. AI-generated proposal, not a selected game.`;
-  image.classList.remove('fade-in');
-  // Waiting for the image keeps the transition from flashing a previous concept.
-  try { await image.decode(); } catch { /* The gallery link remains available. */ }
-  if (image.src.endsWith(`${slug}.jpg`)) image.classList.add('fade-in');
-});
+const conceptPicker = document.querySelector('#concept-picker');
+if (conceptPicker) {
+  conceptPicker.hidden = false;
+  document.querySelector('#concept-select').addEventListener('change', async event => {
+    const slug = event.target.value;
+    const concept = concepts[slug];
+    if (!concept) return;
+    const image = document.querySelector('#concept-image');
+    image.src = `/assets/concepts/${slug}.jpg`;
+    image.alt = concept.alt;
+    document.querySelector('#concept-name').textContent = concept.title;
+    document.querySelector('#concept-announcement').textContent = `${concept.title}. AI-generated proposal, not a selected game.`;
+    image.classList.remove('fade-in');
+    // Waiting for the image keeps the transition from flashing a previous concept.
+    try { await image.decode(); } catch { /* The gallery link remains available. */ }
+    if (image.src.endsWith(`${slug}.jpg`)) image.classList.add('fade-in');
+  });
+}
 
 let storage;
 try { storage = window.localStorage; } catch { storage = null; }
 const provider = createGitHubProvider({ storage });
 const refresh = document.querySelector('#refresh-data');
-refresh.hidden = false;
+if (refresh) refresh.hidden = false;
 const formatNumber = new Intl.NumberFormat();
 const dateFormat = new Intl.DateTimeFormat(undefined, { dateStyle: 'medium', timeStyle: 'short' });
 function dateLabel(value) {
@@ -126,5 +131,7 @@ async function updateGitHub(force = false) {
     refresh.textContent = 'Refresh data';
   }
 }
-refresh.addEventListener('click', () => updateGitHub(true));
-updateGitHub();
+if (refresh) {
+  refresh.addEventListener('click', () => updateGitHub(true));
+  updateGitHub();
+}
