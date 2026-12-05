@@ -71,9 +71,11 @@ Ideas, art, music, testing, documentation, community work, and code all deserve 
 
 **No project software or asset license has been selected.** Public repository visibility does not itself grant permission to reuse or commercially distribute contributions. Do not assume an open-source license. Revenue sharing, commercial ownership, intellectual property ownership, licensing, and monetization remain unresolved and must be discussed and agreed before substantial development. See [the full hold](docs/RIGHTS_AND_LICENSING.md).
 
-## A foundation that can grow
+## Beyond the first game: a possible community collective
 
-Our current focus is one game. A lasting collaborative team, more games, software projects, hardware experiments, community events, game jams, collaborative livestreams, or a larger virtual collective are possible future directions, not commitments.
+The first game is our immediate focus, but some members are interested in a future collaborative network of specialists—developers, artists, musicians, hardware enthusiasts, testers, organizers, and more—who could join forces on larger projects. This is an **idea for community discussion, not an existing agency or official organization**. Nobody is committing to future work, and no commercial or ownership terms have been decided.
+
+Read the [multi-specialist collective proposal](docs/MULTI_SPECIALIST_COLLECTIVE.md) to explore the vision, possible structure, and open questions. Future games, software, hardware experiments, events, and creative projects would each need their own community decision and appropriate agreements.
 
 ## Project guide
 
