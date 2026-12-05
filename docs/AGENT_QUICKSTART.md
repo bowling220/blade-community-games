@@ -4,6 +4,8 @@ Use any assistant or terminal harness that can read Markdown files or fetch URLs
 
 ## Fastest start: paste one prompt
 
+For the authorized static website, read [website licensing](../website/LICENSING.md): original software is MIT, original website prose and favicon are CC BY 4.0, and concept illustrations are excluded. Preserve notices and confirm applicable contribution terms in the PR. Future game licensing remains undecided.
+
 Paste this into your assistant:
 
 ```text

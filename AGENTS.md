@@ -10,7 +10,7 @@ This repository is in community formation and concept collection. Work on docume
 
 The organizer has separately authorized the static community website in `website/`. Follow its `AGENTS.md` and `README.md` for the website build, checks and Render configuration. Website frontend tooling does not select the community game's technology stack; gameplay remains out of scope.
 
-Read README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, SECURITY.md, docs/COMMUNITY_DECISIONS.md, and docs/RIGHTS_AND_LICENSING.md before work. Respect the development gates in ROADMAP.md. Public visibility is not a software or asset license. Do not independently decide ownership, revenue sharing, licensing, or monetization.
+Read README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, SECURITY.md, docs/COMMUNITY_DECISIONS.md, and docs/RIGHTS_AND_LICENSING.md before work. Respect the development gates in ROADMAP.md. The website has scoped MIT/CC BY 4.0 terms in `website/LICENSING.md`; preserve notices and exclusions. Public visibility alone is not a software or asset license. Do not independently decide ownership, revenue sharing, licensing, or monetization.
 
 ## Coordinated work
 
