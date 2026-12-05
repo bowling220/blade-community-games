@@ -15,4 +15,6 @@ The organizer has shared a community invitation in the Discord channel. Concept 
 
 ## Possible future opportunities
 
-A long-term collaborative team, additional games, software projects, hardware experiments, community development events, game jams, collaborative livestreams, or a larger virtual development collective may be proposed later. These are possibilities, not commitments. The current repository remains focused on one game; split future projects into their own spaces only after community agreement.
+A long-term team of specialists spanning development, music, art, hardware, testing, and production may eventually collaborate on additional games, software, hardware experiments, community events, game jams, or livestream projects. This broader vision is explained in the [multi-specialist collective proposal](docs/MULTI_SPECIALIST_COLLECTIVE.md), which is open for discussion and **not yet adopted**.
+
+These are possibilities, not commitments, paid positions, or evidence of an official agency. The current repository remains focused on one game; consider future projects and organizational changes only with community agreement, clear permissions, and appropriate rights arrangements.
