@@ -25,7 +25,7 @@ Public board: https://github.com/users/bowling220/projects/1
 | Approved | Decision recorded; prerequisites still to prepare |
 | Ready for Development | Clear scope, acceptance criteria, dependencies, rights, and review path; formation tasks can be ready without authorizing game development |
 | In Progress | Claim confirmed and work underway |
-| Under Review | PR or deliverable awaiting independent review |
+| Under Review | PR or deliverable awaiting owner review; independent approval once more reviewers join |
 | Testing | Agreed verification underway |
 | Completed | Acceptance verified, PR merged when applicable, and credits checked |
 
@@ -33,8 +33,8 @@ Add accepted issues from this repository to the board and set Status. Keep the i
 
 ## Review and integration
 
-Main requires one independent approving review, stale approvals are dismissed, conversations must be resolved, and force pushes/deletion are blocked. The owner is also subject to protection. There are no application checks yet because there is no stack. Do not bypass protection to merge your own work. Wait for another trusted reviewer when needed. Check scope, conflicts, security, rights, accessibility, validation, and credits before merging; prefer focused squash merges.
+Main requires a pull request, resolved conversations, and blocks force pushes/deletion, including for the owner. During the sole-maintainer phase the required independent approval count is zero; the owner reviews contributions and may authorize an agent to merge checked foundation/documentation PRs. This is not independent review. Restore one independent approving review before granting anyone else write access. Stale review dismissal remains configured. There are no application checks yet because there is no stack. Do not bypass protection. Check scope, conflicts, security, rights, accessibility, validation, and credits before merging; prefer focused squash merges.
 
 ## Setup and remaining configuration
 
-See [SETUP_STATUS.md](SETUP_STATUS.md) for verified setup and any remaining manual steps. Publish a dedicated private moderation contact before a broad community launch. Announce the concept participation period only when the organizer is ready to welcome the community. Native poll choices and deadlines are created when an actual vote is ready, not preselected during setup.
+See [SETUP_STATUS.md](SETUP_STATUS.md) for verified setup and any remaining manual steps. For now, use public issues for ordinary, non-sensitive questions and GitHub’s Report content for abuse. A private Discord moderation route can be added once the organizer supplies the exact handle/link; no email contact is planned. Never ask for confidential reports in public issues. Announce the concept participation period only when the organizer is ready to welcome the community. Native poll choices and deadlines are created when an actual vote is ready, not preselected during setup.

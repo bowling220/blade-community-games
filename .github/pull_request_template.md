@@ -24,4 +24,4 @@ People who contributed ideas, feedback, art, testing, docs, or code; preferred p
 - [ ] No gameplay, premature stack choice, branding, or unresolved rights decision introduced.
 - [ ] Verification and limitations are accurately reported; accessibility considered.
 - [ ] Credits included or an attribution preference recorded.
-- [ ] Ready for independent review; no merge before approval.
+- [ ] Ready for owner review under CONTRIBUTING.md; independent approval required once additional writers join.

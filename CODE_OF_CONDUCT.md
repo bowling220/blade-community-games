@@ -15,7 +15,7 @@ This applies to repository content, issues, PRs, Discussions, and project spaces
 
 ## Reporting and response
 
-For public spam or abusive content, use GitHub’s **Report content** feature. For a confidential project report, use an available private contact route explicitly published on [@bowling220’s profile](https://github.com/bowling220); if none is available, use GitHub’s reporting tools rather than posting personal details publicly. Do not use security advisories for general conduct reports. A dedicated confidential moderation contact remains a maintainer setup item.
+For spam or abusive content, use GitHub’s **Report content** feature. Public GitHub issues are available for ordinary, non-sensitive community questions; they are not a confidential reporting channel. A private Discord contact can be added after the organizer supplies a verified handle or link. No project email or private Discord reporting route is currently published. Until then, use GitHub’s reporting tools for abuse rather than posting personal details publicly. Do not use security advisories for general conduct reports.
 
 The organizer initially moderates. Reports should be handled discreetly, with only the information needed to address the behavior shared. Moderators should recuse themselves when involved; if no independent moderator is available, GitHub’s reporting tools remain available. No response time or confidentiality guarantee beyond the platform’s capabilities is promised.
 

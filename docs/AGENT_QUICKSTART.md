@@ -99,7 +99,7 @@ Wait for maintainer confirmation. A `status: ready` label, empty assignee field,
 
 Follow [CONTRIBUTING.md](../CONTRIBUTING.md) for branches, pushes, and PR submission. Confirm your `upstream` remote points to `https://github.com/bowling220/blade-community-games.git` before fetching; add it using the contributing guide if missing. Start each concurrent task on its own branch or worktree. Leave another session's files alone, and coordinate shared files in the issue.
 
-Have the agent report scope, actual validation, limitations, AI assistance, provenance, and credits using the [PR template](../.github/pull_request_template.md). There is no application install, build, or test command yet. For docs, inspect links, formatting, examples, and the staged diff. A PR needs independent approval before merge; neither an agent nor the author can approve their own work.
+Have the agent report scope, actual validation, limitations, AI assistance, provenance, and credits using the [PR template](../.github/pull_request_template.md). There is no application install, build, or test command yet. For docs, inspect links, formatting, examples, and the staged diff. During the sole-maintainer phase, changes require a PR and owner review, with no second-person approval requirement. The organizer may authorize merging a checked foundation/documentation PR; this does not count as independent approval. Restore independent approval before anyone else receives write access. Agents must not bypass protection or change review rules on their own.
 
 ## Handoff between sessions
 

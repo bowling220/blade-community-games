@@ -18,7 +18,7 @@ Read README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, SECURITY.md, docs/COMMUNITY
 - Keep diffs focused. Avoid generated bulk rewrites, unrelated formatting, destructive resets, and unsolicited dependency installation.
 - Rebase or merge carefully against current main; inspect conflicts and preserve both contributors’ intent. Escalate ambiguous conflicts.
 - Record material AI assistance, verification performed, limitations, and attribution in the PR. Never claim unrun tests passed.
-- Require human review and independent approval before merging. Never bypass branch protection or grant agent credentials extra permissions.
+- Require owner review and follow the current review policy in CONTRIBUTING.md. During the sole-maintainer phase, the organizer may authorize merging a checked foundation/documentation PR without independent approval. Do not represent this as independent review. Never bypass branch protection, change review rules without owner authorization, or grant agent credentials extra permissions.
 
 ## Security and infrastructure
 

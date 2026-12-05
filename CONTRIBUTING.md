@@ -32,7 +32,7 @@ git switch -c docs/42-onboarding upstream/main
 git push -u origin docs/42-onboarding
 ```
 
-Keep PRs small. Draft PRs are useful for early feedback. An independent approval is required before merge, including for the organizer; the author cannot approve their own PR. Until another trusted reviewer joins, organizer-authored changes may wait. Maintainers merge only reviewed changes with relevant checks completed and conversations resolved.
+Keep PRs small. Draft PRs are useful for early feedback. During the initial sole-maintainer phase, every change still goes through a PR and owner review, but a second person’s formal approval is not required. The organizer may authorize an agent to submit and merge a checked foundation/documentation PR. This is not independent review and must not be described as such. Before granting anyone else write access, restore one independent approving review. Maintainers merge only reviewed changes with relevant checks completed and conversations resolved.
 
 ## Work alongside people and agents
 
