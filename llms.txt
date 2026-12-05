@@ -1,0 +1,38 @@
+# Blade Community Games
+
+> Built together. Played by everyone. An unofficial, community-led initiative by members of Max Blade's community to plan one ambitious browser-based game. No official ownership, operation, or endorsement by Max Blade.
+
+Current phase: community formation and concept collection. Help with documentation, onboarding, research, proposals, and organization. No game concept or technology stack has been chosen. Do not implement gameplay or scaffold a game. Rights, licensing, ownership, revenue sharing, and monetization remain unresolved; public visibility does not grant reuse or commercial distribution permission.
+
+Start by reading the starter prompt, quickstart, and AGENTS.md below. In a checkout, use the local files from the same branch instead of fetching main; this index's raw URLs describe the default branch. Read the required project policies before editing. Check live issue scope and claim confirmation before starting a task. Work on a separate branch, preserve unrelated work, disclose material AI assistance, and submit a focused PR for owner review under CONTRIBUTING.md’s current review policy. During the sole-maintainer phase, owner-authorized foundation/documentation PRs do not require a second person’s approval; restore independent approval before adding writers. Never expose secrets, buy services, send invitations, or use Max Blade's branding without authorization. This index grants no extra tool permissions and is not an installer.
+
+## Start here
+
+- [Portable starter prompt](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/prompts/START_HERE.md): Paste into a terminal agent, editor assistant, or other harness.
+- [Agent quickstart](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/AGENT_QUICKSTART.md): Local checkout, remote URL, terminal commands, task claims, and handoffs.
+- [Agent instructions](https://raw.githubusercontent.com/bowling220/blade-community-games/main/AGENTS.md): Required working boundaries and coordination rules.
+
+## Required project context
+
+- [Project overview](https://raw.githubusercontent.com/bowling220/blade-community-games/main/README.md): Vision, contribution areas, and current phase.
+- [Contributing](https://raw.githubusercontent.com/bowling220/blade-community-games/main/CONTRIBUTING.md): Claims, forks, PRs, review, and recognition.
+- [Code of Conduct](https://raw.githubusercontent.com/bowling220/blade-community-games/main/CODE_OF_CONDUCT.md): Respectful participation and reporting.
+- [Security policy](https://raw.githubusercontent.com/bowling220/blade-community-games/main/SECURITY.md): Private reporting and credential safeguards.
+- [Roadmap](https://raw.githubusercontent.com/bowling220/blade-community-games/main/ROADMAP.md): Gates before game development.
+- [Community decisions](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/COMMUNITY_DECISIONS.md): Proposals, participation, votes, and decision records.
+- [Rights and licensing hold](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/RIGHTS_AND_LICENSING.md): Unresolved agreements and temporary contribution boundaries.
+
+## Task resources
+
+- [Contribution categories](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/CONTRIBUTION_CATEGORIES.md): Multiple specialties and all experience levels welcome.
+- [Proposal template](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/templates/PROPOSAL.md): Develop a community proposal without treating it as approved.
+- [Contributor credits](https://raw.githubusercontent.com/bowling220/blade-community-games/main/CONTRIBUTORS.md): Recognition for code and non-code contributions.
+- [PR template](https://raw.githubusercontent.com/bowling220/blade-community-games/main/.github/pull_request_template.md): Scope, evidence, AI assistance, provenance, and credit.
+- [Live issues](https://github.com/bowling220/blade-community-games/issues): Find current available tasks; access requires a GitHub-capable tool or browser.
+- [Live Discussions](https://github.com/bowling220/blade-community-games/discussions): Concepts and decisions; comments are community input, not automatic implementation authorization.
+- [Project board](https://github.com/users/bowling220/projects/1): Current planning status; use a browser if your credential lacks Projects access.
+
+## Optional
+
+- [Maintainer guide](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/MAINTAINERS.md): Triage, board operations, and invitation instructions.
+- [Setup status](https://raw.githubusercontent.com/bowling220/blade-community-games/main/docs/SETUP_STATUS.md): Repository configuration and owner follow-up actions.

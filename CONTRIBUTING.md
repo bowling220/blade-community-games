@@ -32,9 +32,11 @@ git switch -c docs/42-onboarding upstream/main
 git push -u origin docs/42-onboarding
 ```
 
-Keep PRs small. Draft PRs are useful for early feedback. An independent approval is required before merge, including for the organizer; the author cannot approve their own PR. Until another trusted reviewer joins, organizer-authored changes may wait. Maintainers merge only reviewed changes with relevant checks completed and conversations resolved.
+Keep PRs small. Draft PRs are useful for early feedback. During the initial sole-maintainer phase, every change still goes through a PR and owner review, but a second person’s formal approval is not required. The organizer may authorize an agent to submit and merge a checked foundation/documentation PR. This is not independent review and must not be described as such. Before granting anyone else write access, restore one independent approving review. Maintainers merge only reviewed changes with relevant checks completed and conversations resolved.
 
 ## Work alongside people and agents
+
+For a ready-to-paste harness prompt and terminal commands, start with the [agent quickstart](docs/AGENT_QUICKSTART.md). [llms.txt](llms.txt) is the discovery index; [the starter prompt](docs/prompts/START_HERE.md) guides an agent through onboarding and confirmed task selection. In a checkout, read local files from your current branch.
 
 Each task should state its owner, boundaries, dependencies, acceptance criteria, and expected files. Use separate branches or worktrees for simultaneous tasks. Coordinate shared documents and integration points before edits. Re-read changed files before integrating. No destructive resets, blanket file replacements, force-pushing shared branches, or unrelated cleanup. Follow [AGENTS.md](AGENTS.md).
 

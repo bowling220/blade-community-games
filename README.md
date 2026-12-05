@@ -43,6 +43,20 @@ See the [contribution categories](docs/CONTRIBUTION_CATEGORIES.md) for examples 
 4. Browse **good first issue** and **help wanted** tasks. Comment before starting so a maintainer can confirm the scope and claim.
 5. Follow [CONTRIBUTING.md](CONTRIBUTING.md) to fork, make a focused change, and open a pull request. Direct write access is not required.
 
+## Bring your own AI agent
+
+Point your terminal agent, editor assistant, or other harness at our [llms.txt](llms.txt) entry point. It links directly to plain-text project context, working rules, and a portable starter prompt.
+
+Paste this into your assistant:
+
+```text
+Read https://raw.githubusercontent.com/bowling220/blade-community-games/main/llms.txt
+and follow its portable starter prompt and required context links.
+Help me find a contribution that fits my interests before making changes.
+```
+
+Already in a checkout? Ask your agent to read local `llms.txt`, `AGENTS.md`, and `docs/prompts/START_HERE.md`. The [agent quickstart](docs/AGENT_QUICKSTART.md) includes fork commands, Bash and PowerShell examples, task claims, and session handoffs. No paid tool or game stack is required. Agents follow the same task claims, planning boundaries, credit, and independent review process as everyone else.
+
 ## Decisions belong to the community
 
 Discussions are for ideas, questions, and proposals. Issues are for agreed, actionable work. Polls support community decisions after an open discussion period. Read the [decision process](docs/COMMUNITY_DECISIONS.md) for participation windows, voting, ties, and decision records.

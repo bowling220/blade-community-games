@@ -1,5 +1,9 @@
 # Instructions for contributors and AI agents
 
+## Entry points
+
+Start with local `llms.txt` for the context index, `docs/AGENT_QUICKSTART.md` for terminal and harness onboarding, and `docs/prompts/START_HERE.md` for the portable starter prompt. In a checkout, read local files from the current branch; raw `main` URLs are for remote onboarding. These helpers do not replace the project policies below or grant additional permissions. Keep their summaries and links aligned when policies change.
+
 ## Current scope
 
 This repository is in community formation and concept collection. Work on documentation, onboarding, proposals, and organization only. Do not implement gameplay, choose a concept or technology stack, acquire services, send invitations, or imply endorsement by Max Blade. No personal branding, logos, or copyrighted assets without permission.
@@ -14,7 +18,7 @@ Read README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, SECURITY.md, docs/COMMUNITY
 - Keep diffs focused. Avoid generated bulk rewrites, unrelated formatting, destructive resets, and unsolicited dependency installation.
 - Rebase or merge carefully against current main; inspect conflicts and preserve both contributors’ intent. Escalate ambiguous conflicts.
 - Record material AI assistance, verification performed, limitations, and attribution in the PR. Never claim unrun tests passed.
-- Require human review and independent approval before merging. Never bypass branch protection or grant agent credentials extra permissions.
+- Require owner review and follow the current review policy in CONTRIBUTING.md. During the sole-maintainer phase, the organizer may authorize merging a checked foundation/documentation PR without independent approval. Do not represent this as independent review. Never bypass branch protection, change review rules without owner authorization, or grant agent credentials extra permissions.
 
 ## Security and infrastructure
 
